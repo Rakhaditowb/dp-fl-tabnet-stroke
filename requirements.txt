@@ -1,0 +1,15 @@
+# Install PyTorch (>= 2.0) first, matching your CPU/GPU setup: https://pytorch.org/get-started/locally/
+numpy
+pandas
+scipy
+scikit-learn
+imbalanced-learn
+statsmodels
+matplotlib
+pytorch-tabnet
+opacus
+thop
+jupyterlab
+ipykernel
+# Optional, only to rerun the GA search (RUN_GA = True in notebook 01):
+# mealpy
